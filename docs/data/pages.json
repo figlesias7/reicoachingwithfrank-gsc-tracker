@@ -2,23 +2,23 @@
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/wholesaling-real-estate-mentor",
     "clicks": 10,
-    "impressions": 1840,
-    "ctr": 0.005434782608695652,
-    "position": 11.441847826086956
+    "impressions": 1863,
+    "ctr": 0.005367686527106817,
+    "position": 11.370907139023082
   },
   {
     "page": "https://www.reicoachingwithfrank.com/",
     "clicks": 9,
-    "impressions": 342,
-    "ctr": 0.02631578947368421,
-    "position": 7.584795321637427
+    "impressions": 344,
+    "ctr": 0.02616279069767442,
+    "position": 7.566860465116279
   },
   {
     "page": "https://www.reicoachingwithfrank.com/aboutus",
     "clicks": 3,
-    "impressions": 249,
-    "ctr": 0.012048192771084338,
-    "position": 7.5582329317269075
+    "impressions": 252,
+    "ctr": 0.011904761904761904,
+    "position": 7.531746031746032
   },
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/fix-and-flip-mentor",
@@ -42,11 +42,18 @@
     "position": 8.052631578947368
   },
   {
+    "page": "https://www.reicoachingwithfrank.com/coaching",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+  },
+  {
     "page": "https://www.reicoachingwithfrank.com/contactus",
     "clicks": 0,
-    "impressions": 14,
+    "impressions": 15,
     "ctr": 0,
-    "position": 4.857142857142858
+    "position": 5
   },
   {
     "page": "https://www.reicoachingwithfrank.com/courses/Analyze-For-Success-in-Real-Estate-674ee412d8745f0bbe82f934",
@@ -58,16 +65,16 @@
   {
     "page": "https://www.reicoachingwithfrank.com/privacypolicy",
     "clicks": 0,
-    "impressions": 27,
+    "impressions": 28,
     "ctr": 0,
-    "position": 4.222222222222222
+    "position": 4.214285714285714
   },
   {
     "page": "https://www.reicoachingwithfrank.com/products",
     "clicks": 0,
-    "impressions": 27,
+    "impressions": 28,
     "ctr": 0,
-    "position": 5.888888888888889
+    "position": 5.892857142857143
   },
   {
     "page": "https://www.reicoachingwithfrank.com/products#nav_bar",
@@ -86,9 +93,9 @@
   {
     "page": "https://www.reicoachingwithfrank.com/refundpolicy",
     "clicks": 0,
-    "impressions": 30,
+    "impressions": 31,
     "ctr": 0,
-    "position": 7.7
+    "position": 7.774193548387097
   },
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/about",
@@ -254,9 +261,9 @@
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/store",
     "clicks": 0,
-    "impressions": 187,
+    "impressions": 190,
     "ctr": 0,
-    "position": 35.11764705882353
+    "position": 34.93157894736842
   },
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/ways-to-finance-deals",
@@ -289,9 +296,9 @@
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/what-percentage-profit-on-a-flip",
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 34,
     "ctr": 0,
-    "position": 8.757575757575758
+    "position": 8.705882352941178
   },
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/what-successful-wholesale-deals-actually-look-like",
@@ -317,7 +324,7 @@
   {
     "page": "https://www.reicoachingwithfrank.com/s/pages/wholesaling",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
     "position": 8
   },
@@ -366,15 +373,15 @@
   {
     "page": "https://www.reicoachingwithfrank.com/s/store",
     "clicks": 0,
-    "impressions": 31,
+    "impressions": 32,
     "ctr": 0,
-    "position": 11.064516129032258
+    "position": 10.8125
   },
   {
     "page": "https://www.reicoachingwithfrank.com/termsofuse",
     "clicks": 0,
-    "impressions": 39,
+    "impressions": 40,
     "ctr": 0,
-    "position": 4.3076923076923075
+    "position": 4.325
   }
 ]
