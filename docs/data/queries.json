@@ -2,16 +2,16 @@
   {
     "query": "frank iglesias",
     "clicks": 4,
-    "impressions": 254,
-    "ctr": 0.015748031496062992,
-    "position": 8.507874015748031
+    "impressions": 255,
+    "ctr": 0.01568627450980392,
+    "position": 8.509803921568627
   },
   {
     "query": "real estate wholesaling mentor",
     "clicks": 4,
-    "impressions": 287,
-    "ctr": 0.013937282229965157,
-    "position": 7.916376306620209
+    "impressions": 288,
+    "ctr": 0.013888888888888888,
+    "position": 7.899305555555555
   },
   {
     "query": "real estate wholesaling mentorship",
@@ -40,6 +40,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 87
+  },
+  {
+    "query": "awesome rei cost",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 15
   },
   {
     "query": "beginner's guide to real estate investing",
@@ -478,9 +485,9 @@
   {
     "query": "real estate mentorship",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 58
+    "position": 44
   },
   {
     "query": "real estate mentorship program cost",
@@ -520,9 +527,9 @@
   {
     "query": "real estate wholesale mentor",
     "clicks": 0,
-    "impressions": 257,
+    "impressions": 258,
     "ctr": 0,
-    "position": 11.050583657587548
+    "position": 11.011627906976743
   },
   {
     "query": "real estate wholesale mentor near me",
@@ -562,9 +569,9 @@
   {
     "query": "rei frank",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 14,
     "ctr": 0,
-    "position": 5.166666666666667
+    "position": 5.857142857142857
   },
   {
     "query": "rei game changers",
@@ -600,6 +607,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 51
+  },
+  {
+    "query": "rei ugo financial education",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57.5
   },
   {
     "query": "rei university",
@@ -646,9 +660,9 @@
   {
     "query": "role of a mentor in guiding your wholesaling journey",
     "clicks": 0,
-    "impressions": 29,
+    "impressions": 39,
     "ctr": 0,
-    "position": 9.96551724137931
+    "position": 8.333333333333332
   },
   {
     "query": "role of patience in successful wholesaling",
@@ -702,9 +716,9 @@
   {
     "query": "wholesale mentor",
     "clicks": 0,
-    "impressions": 38,
+    "impressions": 40,
     "ctr": 0,
-    "position": 12.921052631578947
+    "position": 12.675
   },
   {
     "query": "wholesale real estate coaching",
@@ -751,9 +765,16 @@
   {
     "query": "working with real estate wholesaling mentors",
     "clicks": 0,
-    "impressions": 184,
+    "impressions": 185,
     "ctr": 0,
-    "position": 5.538043478260869
+    "position": 5.513513513513513
+  },
+  {
+    "query": "www.lorienfrankcoaching.com",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
   },
   {
     "query": "\u5bcc\u88d5\u5c64 \u55b6\u696d \u7814\u4fee \u30b3\u30c4",

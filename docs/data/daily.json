@@ -1706,5 +1706,12 @@
     "impressions": 21,
     "ctr": 0,
     "position": 8.380952380952381
+  },
+  {
+    "date": "2026-12-03",
+    "clicks": 0,
+    "impressions": 31,
+    "ctr": 0,
+    "position": 9.612903225806452
   }
 ]
