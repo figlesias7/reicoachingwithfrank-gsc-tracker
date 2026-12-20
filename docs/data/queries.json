@@ -2,9 +2,9 @@
   {
     "query": "frank iglesias",
     "clicks": 4,
-    "impressions": 275,
-    "ctr": 0.014545454545454545,
-    "position": 8.425454545454546
+    "impressions": 277,
+    "ctr": 0.01444043321299639,
+    "position": 8.429602888086642
   },
   {
     "query": "real estate wholesaling mentor",
@@ -408,9 +408,9 @@
   {
     "query": "principles rei",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 36,
     "ctr": 0,
-    "position": 42.53125
+    "position": 44.25
   },
   {
     "query": "read real estate titans: 7 key lessons from the world's top real estate investors online",
@@ -460,6 +460,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 54
+  },
+  {
+    "query": "real estate investment coaching mentoring",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 90
   },
   {
     "query": "real estate investor mentor cost",
