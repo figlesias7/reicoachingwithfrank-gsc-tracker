@@ -2,9 +2,9 @@
   {
     "query": "frank iglesias",
     "clicks": 4,
-    "impressions": 277,
-    "ctr": 0.01444043321299639,
-    "position": 8.429602888086642
+    "impressions": 278,
+    "ctr": 0.014388489208633094,
+    "position": 8.424460431654676
   },
   {
     "query": "real estate wholesaling mentor",
@@ -541,9 +541,9 @@
   {
     "query": "real estate wholesale mentor",
     "clicks": 0,
-    "impressions": 289,
+    "impressions": 290,
     "ctr": 0,
-    "position": 10.321799307958477
+    "position": 10.306896551724138
   },
   {
     "query": "real estate wholesale mentor near me",
@@ -719,6 +719,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 70
+  },
+  {
+    "query": "what is wholesale mentor",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
   },
   {
     "query": "what to get out of real estate coaching",
